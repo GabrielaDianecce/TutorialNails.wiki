@@ -1,0 +1,2 @@
+Realicé la creación del cronograma anual, con todas las tareas que debo desarrollar para mi sistema.
+La idea del cronograma es ver que tengo para hacer en cada semana, e ir cumpliendo las tareas necesarias hasta fin de año.
