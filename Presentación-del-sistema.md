@@ -1,1 +1,2 @@
 El motivo por el cual elegi desarrollar un sistema con tutoriales de decoraciones de uñas, es por ser algo que particularmente utilizo en mi dia a dia. Las decoraciones de uñas son una pasión, entonces quise elegir algo que me diera placer en hacer. 
+El objetivo es hacer un sistema facil de entender y de utilizar.
