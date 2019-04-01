@@ -1,0 +1,1 @@
+Fue realizado el diagrama de casos de usos para el mejor funcionamiento del sistema, explicando de manera objetiva las acciones realizadas tanto por el usuario como el administrador.
