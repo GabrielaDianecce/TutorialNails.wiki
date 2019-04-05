@@ -1,0 +1,1 @@
+Realice el diagrama de classes, teniendo en cuenta todas las informaciones necesarias (atributos) para cada clase, y las acciones que podran ser realizadas (métodos).
