@@ -1,0 +1,1 @@
+La realización  del diagrama de casos de usos, tiene por objetivo analizar y entender las acciones que el usuario y el administrador pueden llevar a cabo en el sistema.
