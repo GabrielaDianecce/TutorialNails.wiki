@@ -1,1 +1,2 @@
+![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/classesdaw2.png)
 Realice el diagrama de classes, teniendo en cuenta todas las informaciones necesarias (atributos) para cada clase, y las acciones que podran ser realizadas (métodos).
