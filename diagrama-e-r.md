@@ -1,0 +1,1 @@
+![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/diagramae-r.png)
