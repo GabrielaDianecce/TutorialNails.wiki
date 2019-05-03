@@ -1,9 +1,31 @@
-Wireframe usuario:
+Wireframe usuario
+LOGIN:
 
-![](https://github.com/GabrielaDianecce/TutorialNails/blob/1a10e537bab4b1463833781e22f265087254d844/usuarioinfo4.png)
+![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/login.png)        
+
+HOME
+
+![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/home.png)
+
+REGISTRO:
+
+![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/registro.png)
+
+GALERIA:
+
+![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/galeria.png)
+
+EDITAR PERFIL:
+
+![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/editarperfil.png)
+
+VIDEOS:
+
+ ![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/videos.png)
 
 
-Wireframe Administrador:
 
 
-![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/adminfo4.png)
+
+
+
