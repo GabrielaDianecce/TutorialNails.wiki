@@ -1,0 +1,1 @@
+En seguida del menu, hay un slider de imagenes.
