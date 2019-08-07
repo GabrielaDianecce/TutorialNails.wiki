@@ -1,0 +1,1 @@
+El pie de pagina es centralizado, y contiene los iconos de redes sociales. ![](https://github.com/GabrielaDianecce/TutorialNails/blob/master/footer.png)
