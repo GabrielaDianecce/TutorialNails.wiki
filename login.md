@@ -1,1 +1,1 @@
-El login del usuario esta casi terminado, falta la conexion con gmail.
+El login del usuario esta casi terminado, falta el boton para hacer la conexion con gmail.
