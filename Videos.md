@@ -1,0 +1,1 @@
+La galeria de videos esta casi pronta, pero me cuesta acomodarlos en las posiciones que quiero.
