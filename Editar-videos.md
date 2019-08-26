@@ -1,0 +1,1 @@
+Tengo problemas para alinear los videos en las columnas.
