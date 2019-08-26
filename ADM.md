@@ -1,0 +1,1 @@
+Los iconos de la pagina principal estan funcionando con los links correspondientes. Pero tengo problemas para posicionarlos con css.
